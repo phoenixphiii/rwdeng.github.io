@@ -13,7 +13,7 @@ I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Pe
 [Email](mailto:rwdeng@smail.nju.edu.cn) / [WeChat: Harper0915](javascript:void(0);)
 
 ### 🔬 Research Interests
-Electromagnetic Spectrum Map &nbsp;·&nbsp; Electromagnetic Situation Awareness &nbsp;·&nbsp; Data Fusion
+Electromagnetic Spectrum Map, Electromagnetic Situation Awareness, Data Fusion
 
 ### 🎓 Education
 
@@ -28,9 +28,11 @@ Electromagnetic Spectrum Map &nbsp;·&nbsp; Electromagnetic Situation Awareness 
   [[Paper]](https://doi.org/10.1109/JSTARS.2026.3721527)
 
 ### 🌐 Academic Service
-* **Student Editor**, *Journal of Radars*.
+* **Editorial Intern**, *Journal of Radars*.
 
 ### 🏆 Honors and Awards
-* **2026** - Graduate Talent Scholarship.
+* **2026** - Graduate Talent Scholarship, Nanjing University.
 * **2025** - Outstanding Graduate Student, Nanjing University.
-* **2024** - First-Class Graduate Academic Scholarship.
+* **2024** - First-Class Graduate Academic Scholarship, Nanjing University.
+* **2023** - Xiaomi Scholarship, Nanjing University of Science and Technology.
+* **2022** - Merit Student, Nanjing University of Science and Technology.
