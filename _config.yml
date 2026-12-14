@@ -7,7 +7,7 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "China"
+locale                   : "en-US"
 site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Ruowen Deng"
 title_separator          : "-"
@@ -16,7 +16,7 @@ description              : &description "Ph.D. student in Electronic Science and
 url                      : https://phoenixphiii.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "phoenixphiii/phoenixphiii.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -26,8 +26,8 @@ author:
   avatar           : "CV.jpg"
   name             : "Ruowen Deng"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
+  bio              : "Ph.D. student working on spectrum map, electromagnetic situation awareness, and data fusion."
+  location         : "Nanjing, China"
   employer         :
   uri              : # URL
   email            : "rwdeng@smail.nju.edu.cn" 
@@ -56,7 +56,6 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  wechat           : Harper0915 # Username
   bluesky          : 
   facebook         : # Username
   flickr           : # Username
