@@ -28,20 +28,20 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student working on spectrum map, electromagnetic situation awareness, and data fusion."
   location         : "Nanjing, China"
-  employer         :
+  employer         : #
   uri              : # URL
   email            : "rwdeng@smail.nju.edu.cn" 
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    :
+  googlescholar    : #
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0004-9355-4527"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : 
+  pubmed           : #
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,12 +51,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : 
+  github           : #
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : 
+  bluesky          : #
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
