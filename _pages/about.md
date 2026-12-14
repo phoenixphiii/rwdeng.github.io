@@ -13,9 +13,7 @@ I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Pe
 [Email](mailto:rwdeng@smail.nju.edu.cn) / [WeChat: Harper0915](javascript:void(0);)
 
 ### 🔬 Research Interests
-<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px; margin-right: 5px;">Spectrum Mapping</span>
-<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px; margin-right: 5px;">EM Situation Awareness</span>
-<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px;">Data Fusion</span>
+Electromagnetic Spectrum Map &nbsp;·&nbsp; Electromagnetic Situation Awareness &nbsp;·&nbsp; Data Fusion
 
 ### 🎓 Education
 
