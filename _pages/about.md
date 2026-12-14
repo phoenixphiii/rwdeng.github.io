@@ -6,8 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I'm a Ph.D student from School of Electronic Science and Enginerring, Nanjing University. My research interest includes spectrum map, electronicmagnetic situation awareness and data fusion.
+I am a Ph.D. student in the School of Electronic Science and Engineering at Nanjing University. My research interests include spectrum mapping, electromagnetic situation awareness, and data fusion.
 
-I am very fortunate to be advised by Yechao Bai of Radar Signal Processing Lab from School of Electronic Science and Enginerring, Nanjing University. 
+I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Perception and Intelligent Decision, School of Electronic Science and Engineering, Nanjing University.
 
-[Email](mailto:rwdeng@smail.nju.edu.cn) / 
+[Email](mailto:rwdeng@smail.nju.edu.cn)
