@@ -15,7 +15,7 @@ name                     : &name "Ruowen Deng"
 description              : &description "Ph.D. student in Electronic Science and Engineering at Nanjing University"
 url                      : "https://phoenixphiii.github.io" # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "/rwdeng.github.io"
+baseurl                  : 
 repository               : "phoenixphiii/phoenixphiii.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
