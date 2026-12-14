@@ -17,8 +17,8 @@ Spectrum Map, Electromagnetic Situation Awareness, Data Fusion
 
 ### 🎓 Education
 
-* **2024 - Present**, Ph.D. in Information and Communication Engineering (Direct Ph.D. Program), School of Electronic Science and Engineering, Nanjing University.
-* **2020 - 2024**, B.Eng. in Telecommunications Engineering, School of Electronic and Optical Engineering, Nanjing University of Science and Technology.
+* **2024 - Present**, Ph.D. in Information and Communication Engineering, School of Electronic Science and Engineering, Nanjing University.
+* **2020 - 2024**, B.Eng. in Communication Engineering, School of Electronic and Optical Engineering, Nanjing University of Science and Technology.
 
 ### 📚 Publications
 
