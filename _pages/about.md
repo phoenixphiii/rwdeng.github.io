@@ -6,15 +6,20 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a Ph.D. student in the School of Electronic Science and Engineering at Nanjing University. My research interests include spectrum map, electromagnetic situation awareness, and data fusion.
+I am a Ph.D. student in the School of Electronic Science and Engineering at Nanjing University. My research interests include spectrum mapping, electromagnetic situation awareness, and data fusion.
 
-I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Perception and Intelligent Decision (LEPID), School of Electronic Science and Engineering, Nanjing University.
+I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Perception and Intelligent Decision (LEPID), Nanjing University.
 
 [Email](mailto:rwdeng@smail.nju.edu.cn)
 
+### 🔬 Research Interests
+<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px; margin-right: 5px;">Spectrum Mapping</span>
+<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px; margin-right: 5px;">EM Situation Awareness</span>
+<span style="background-color: #f2f3f3; padding: 4px 8px; border-radius: 4px;">Data Fusion</span>
+
 ### 🎓 Education
 
-* **2024 - Present**, Ph.D. in Information and Communication Engineering, School of Electronic Science and Engineering, Nanjing University.
+* **2024 - Present**, Ph.D. in Information and Communication Engineering (Direct Ph.D. Program), School of Electronic Science and Engineering, Nanjing University.
 * **2020 - 2024**, B.Eng. in Telecommunications Engineering, School of Electronic and Optical Engineering, Nanjing University of Science and Technology.
 
 ### 📚 Publications
@@ -25,7 +30,7 @@ I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Pe
   [[Paper]](https://doi.org/10.1109/JSTARS.2026.3721527)
 
 ### 🌐 Academic Service
-* **Editorial Intern** , *Journal of Radars*.
+* **Student Editor**, *Journal of Radars*.
 
 ### 🏆 Honors and Awards
 * **2026** - Graduate Talent Scholarship.
