@@ -23,7 +23,7 @@ repository               : "phoenixphiii/phoenixphiii.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "CV.jpg"
+  avatar           : "profile.png"
   name             : "Ruowen Deng"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student working on spectrum map, electromagnetic situation awareness, and data fusion."
