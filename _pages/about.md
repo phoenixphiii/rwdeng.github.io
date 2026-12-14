@@ -13,7 +13,7 @@ I am fortunate to be advised by Prof. Yechao Bai in the Laboratory of Extreme Pe
 [Email](mailto:rwdeng@smail.nju.edu.cn) / [WeChat: Harper0915](javascript:void(0);)
 
 ### 🔬 Research Interests
-Electromagnetic Spectrum Map, Electromagnetic Situation Awareness, Data Fusion
+Spectrum Map, Electromagnetic Situation Awareness, Data Fusion
 
 ### 🎓 Education
 
